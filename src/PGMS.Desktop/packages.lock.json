@@ -19,11 +19,11 @@
       },
       "Dirkster.AvalonDock": {
         "type": "Direct",
-        "requested": "[5.0.1, )",
-        "resolved": "5.0.1",
-        "contentHash": "xDEEVUGMB5qJ53DPIEnUbctWMeSke2JamHL3NEia4t8L5ApwioCx3UzUTk8JAoEkiXJPHnHBZJiCk8xQXfa2Iw==",
+        "requested": "[5.1.0, )",
+        "resolved": "5.1.0",
+        "contentHash": "5czGy5K2Wl2oeqxeSeHCfDl7/FUGxckK4LsbwOkF/TdLcOFEe0dnIC/GYLfbNttWZESW//f+Th1OpGCBxR7Q+Q==",
         "dependencies": {
-          "Dirkster.AvalonDock.Core": "5.0.1"
+          "Dirkster.AvalonDock.Core": "5.1.0"
         }
       },
       "Dirkster.AvalonDock.Serializer.Xml": {
@@ -46,8 +46,8 @@
       },
       "Dirkster.AvalonDock.Core": {
         "type": "Transitive",
-        "resolved": "5.0.1",
-        "contentHash": "ZDuRCunKD8WEWExa5SkCXYfr3A6V93cpLyqNbUgE3i1o20zs9VU5QzGVyH/uXLnxeH4fVuMyn/YiZUD/ypyMOA=="
+        "resolved": "5.1.0",
+        "contentHash": "/pdmfABnyEJcS8I7sFp9XEnzqG0+skEVYn3OlEaAT6OCGUX+VjOCbWkfwVVB8zjbFkuAfPEsT0PDU44xoasoLQ=="
       },
       "Microsoft.Extensions.AI.Abstractions": {
         "type": "Transitive",
