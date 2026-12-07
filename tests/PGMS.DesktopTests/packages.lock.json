@@ -4,8 +4,8 @@
     "net10.0-windows7.0": {
       "Anthropic": {
         "type": "Transitive",
-        "resolved": "13.12.0",
-        "contentHash": "pIguTtfKb8lfsLRdnsmbzhzmPfwhoVjr2v1M7BVdxYZOR4/2nDiuKcHJBSzS2zsEKyW2is0trrqPKOIuyL1gDg==",
+        "resolved": "13.5.0",
+        "contentHash": "Chj4tZ3tYFNjJ0A1n8zboAJ7sxhd70HvYG6Ob438PwQztv4bq23CIXBjMcAp0yGJ15j2ES2GM+KWk6ZudFhl/w==",
         "dependencies": {
           "Microsoft.Extensions.AI.Abstractions": "10.5.1"
         }
@@ -17,31 +17,31 @@
       },
       "Dirkster.AvalonDock": {
         "type": "Transitive",
-        "resolved": "5.0.2",
-        "contentHash": "WfLzuhDilMqm+OJgA5QW9icEn7eKh/yngVFljh7IPCOCA2Xyz9eznZ0MYWkkdSvHJLNaFI2/Z09z3DNp9W+Apg==",
+        "resolved": "5.0.1",
+        "contentHash": "xDEEVUGMB5qJ53DPIEnUbctWMeSke2JamHL3NEia4t8L5ApwioCx3UzUTk8JAoEkiXJPHnHBZJiCk8xQXfa2Iw==",
         "dependencies": {
-          "Dirkster.AvalonDock.Core": "5.0.2"
+          "Dirkster.AvalonDock.Core": "5.0.1"
         }
       },
       "Dirkster.AvalonDock.Core": {
         "type": "Transitive",
-        "resolved": "5.0.2",
-        "contentHash": "viL+5loMFdTIsnKW7833OK1y0FdlX5o7Kacl76ArRD9DYUD8BcmpV1IeLffrTX7vXv/cNLvGx6OHSKaYfDVe6g=="
+        "resolved": "5.0.1",
+        "contentHash": "ZDuRCunKD8WEWExa5SkCXYfr3A6V93cpLyqNbUgE3i1o20zs9VU5QzGVyH/uXLnxeH4fVuMyn/YiZUD/ypyMOA=="
       },
       "Dirkster.AvalonDock.Serializer.Xml": {
         "type": "Transitive",
-        "resolved": "5.0.2",
-        "contentHash": "q2+GQr72l/LxlmsaC5YRx9rlplpD0SwL1PUjqD1IBWdd00nEuk1W3YOqMlJ8zM9J1ViGy2FJzky1MLbOvV8TSg==",
+        "resolved": "5.0.1",
+        "contentHash": "HzUO0wXvQmVmxQVRoW2qPGmWuuCDqBCQDQszBgqLqOuwKbUAcoWGzf0Qw/2VvfLcNyxPbHipQhx3IzbawE4EdA==",
         "dependencies": {
-          "Dirkster.AvalonDock.Core": "5.0.2"
+          "Dirkster.AvalonDock.Core": "5.0.1"
         }
       },
       "Dirkster.AvalonDock.Themes.VS": {
         "type": "Transitive",
-        "resolved": "5.0.2",
-        "contentHash": "MRoNZ7fF7mdB2NjsHpoOQ4wS09GOTGxPjwPzLBtz+PKXxhRB8JhEad0DrfrDSeBHxOk6V06vBTQX9flYl3lIQg==",
+        "resolved": "5.0.1",
+        "contentHash": "tCjPWl40GBrXaWh5wsueV4+ow/tugZA6ERz5bVRqAfjvr6qN/gBQ6kMwrorSp7esYDOTi20JDGt2m3AMvOOpfA==",
         "dependencies": {
-          "Dirkster.AvalonDock": "5.0.2"
+          "Dirkster.AvalonDock": "5.0.1"
         }
       },
       "Microsoft.Extensions.AI.Abstractions": {
@@ -73,11 +73,11 @@
       "PGMS": {
         "type": "Project",
         "dependencies": {
-          "Anthropic": "[13.12.0, )",
+          "Anthropic": "[13.5.0, )",
           "AvalonEdit": "[6.3.1.120, )",
-          "Dirkster.AvalonDock": "[5.0.2, )",
-          "Dirkster.AvalonDock.Serializer.Xml": "[5.0.2, )",
-          "Dirkster.AvalonDock.Themes.VS": "[5.0.2, )",
+          "Dirkster.AvalonDock": "[5.0.1, )",
+          "Dirkster.AvalonDock.Serializer.Xml": "[5.0.1, )",
+          "Dirkster.AvalonDock.Themes.VS": "[5.0.1, )",
           "PGMS.PostgreSql": "[1.0.0, )"
         }
       },
