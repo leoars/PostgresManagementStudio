@@ -105,7 +105,7 @@ Compare os hashes com o `SHA256SUMS.txt` da release. A partir da v0.1.0-alpha.2 
 gh attestation verify .\PGMS-0.1.0-beta.1-Setup-x64.exe --repo leoars/PostgresManagementStudio
 ```
 
-A v0.1.0-alpha.1 foi compilada na máquina do mantenedor e tem apenas checksums. A assinatura de código pelo programa open source da SignPath Foundation está planejada.
+A v0.1.0-alpha.1 foi compilada na máquina do mantenedor e tem apenas checksums. A assinatura de código está sendo preparada pelo programa open source da SignPath Foundation; veja a [política de assinatura de código](#code-signing-policy).
 
 ### Compilar a partir do código
 
@@ -119,6 +119,17 @@ dotnet run --project src/PGMS.Desktop
 ```
 
 O pacote portátil self-contained inclui .NET/WPF, sem servidor ou ferramentas PostgreSQL. ZIPs candidatos e artefatos locais de aceitação não vêm em um clone novo. Veja [preparação e empacotamento](docs/pt-BR/getting-started.md).
+
+## Code signing policy
+
+Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by [SignPath Foundation](https://signpath.org/) (assinatura de código gratuita fornecida pela SignPath.io, certificado da SignPath Foundation).
+
+- Autores e revisores: [@leoars](https://github.com/leoars)
+- Aprovadores: [@leoars](https://github.com/leoars)
+
+Só o `PGMS.exe`, as DLLs do próprio projeto e o instalador são assinados. Eles são gerados a partir deste repositório pelo [workflow de release](.github/workflows/release.yml), em agentes hospedados pelo GitHub, e cada release é aprovada manualmente antes da assinatura. Bibliotecas de terceiros entram sem modificação. As releases até a v0.1.0-beta.1 não são assinadas.
+
+Política de privacidade: o PGMS não tem telemetria. Ele consulta a API do GitHub para verificar novas versões (o que pode ser desligado) e, só quando você configura um e pede, o provedor de IA que você escolher. Veja a [política de privacidade](docs/pt-BR/privacy.md).
 
 ## Idiomas
 
