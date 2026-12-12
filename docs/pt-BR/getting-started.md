@@ -18,7 +18,7 @@ Compare os hashes com o `SHA256SUMS.txt` da release. A partir da v0.1.0-alpha.2 
 gh attestation verify .\PGMS-0.1.0-beta.1-Setup-x64.exe --repo leoars/PostgresManagementStudio
 ```
 
-A v0.1.0-alpha.1 foi compilada na máquina do mantenedor e tem apenas checksums. A assinatura de código pelo programa open source da SignPath Foundation está planejada.
+A v0.1.0-alpha.1 foi compilada na máquina do mantenedor e tem apenas checksums. A assinatura de código está sendo preparada pelo programa open source da SignPath Foundation; veja a [política de assinatura de código](../../README.pt-BR.md#code-signing-policy).
 
 ## Pré-requisitos
 

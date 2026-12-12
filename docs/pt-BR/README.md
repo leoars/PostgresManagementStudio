@@ -13,6 +13,8 @@
 
 8. [Notas da versão e downloads](release-notes.md).
 
+9. [Privacidade](privacy.md): o que o PGMS envia, para onde e como desligar.
+
 [Contribuição](../../CONTRIBUTING.pt-BR.md) · [Segurança](../../SECURITY.pt-BR.md) · [Revisão para repositório público](public-readiness.md).
 
 Os guias descrevem o candidato local atual M1008. Veja o [índice da documentação](../README.md). Marcos internos e evidências operacionais não estão incluídos. Artefatos locais de teste não vêm em um clone; caminho de artefato não é link de download. Mantenha as duas versões dos guias atualizadas juntas.
